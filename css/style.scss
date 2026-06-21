@@ -1,0 +1,167 @@
+$primary: #e6e6e6;
+$secondary: #ecf6e9;
+$clear: #000000;
+$font1: 'Open Sans', sans-serif;
+$font2: 'Roboto', sans-serif;
+$size: 20px;
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font: $size $font1;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* 👈 Trava a barra de rolagem para os lados */
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.header {
+    width: 100%;
+    background: linear-gradient(to bottom, #144115, rgba(0,0,0,0));
+    font-weight: bold;
+    .header-nav {
+        float: right;
+        ul {
+            list-style: none;
+            margin-top: 20px;
+            li {
+                display: inline-block;
+                a {
+                    margin: 20px;
+                    padding: 10px;
+                    color: $clear;
+                    background: $secondary;
+                    text-decoration: none;
+                    border-radius: 5px;
+                    transition: all 0.1s;
+                    &:hover {
+                        background: #3a9f35;
+                        color: $secondary;
+                      }
+                }
+            }
+        }
+    }
+}
+
+.banner {
+    display: flex;
+    & img {
+        width: 50%;
+    }
+}
+
+.container {
+    width: 100%;
+    margin: 20px auto;
+}
+
+.flex {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin: 10px;
+    text-align: center;
+    gap: 50px;
+    margin-bottom: 20px;
+}
+
+.bottom-ver-mais {
+    text-decoration: none;
+    background: $secondary;
+    color: $clear;
+    padding: 10px;
+    border-radius: 5px;
+    &:hover {
+        background: #3a9f35;
+        color: $secondary;
+    }
+}
+
+p {
+    margin: 15px;
+    line-height: 30px;
+
+}
+
+
+.main-footer {
+    width: 100%;
+    background: linear-gradient(to top, #144115, rgba(0,0,0,0));
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+.main-footer p {
+    margin: 0;
+    opacity: 0.5;
+}
+
+/* Controla a estrutura que envolve as rações no Vermais.php */
+.racao-card {
+    width: 300px;         /* Define uma largura fixa menor para o card da ração */
+    margin: 20px;
+    display: inline-block; /* Alinha um card ao lado do outro */
+    vertical-align: top;
+    text-align: center;
+
+    /* Altera diretamente o tamanho das imagens das rações */
+    img {
+        width: 100%;       /* Força a imagem a respeitar os 300px do card pai */
+        height: 250px;     /* Define uma altura fixa para todas ficarem iguais */
+        object-fit: contain; /* Garante que a foto da ração não fique cortada nem amassada */
+    }
+    
+    /* Ajusta o tamanho dos textos abaixo da ração */
+    h3 {
+        font-size: 16px;
+        margin-top: 10px;
+    }
+}
+
+header.header-estoque {
+    width: 100%;
+    background: linear-gradient(to right, #2b6140, #418c5d);
+    padding: 15px 0;
+    margin-top: 0 !important;
+    margin-bottom: 30px;
+    
+    // Alinha a barra de navegação e joga o botão Início de volta para o topo direito/esquerdo
+    .header-nav {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+        display: flex;
+        justify-content: flex-end; /* Mude para flex-start se preferir o botão na esquerda */
+    }
+
+    ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    a {
+        color: #ffffff !important;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 16px;
+        
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}
+
+
+
+
+

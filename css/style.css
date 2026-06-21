@@ -1,0 +1,151 @@
+@charset "UTF-8";
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font: 20px "Open Sans", sans-serif;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* 👈 Trava a barra de rolagem para os lados */
+}
+
+html {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.header {
+  width: 100%;
+  background: linear-gradient(to bottom, #144115, rgba(0, 0, 0, 0));
+  font-weight: bold;
+}
+.header .header-nav {
+  float: right;
+}
+.header .header-nav ul {
+  list-style: none;
+  margin-top: 20px;
+}
+.header .header-nav ul li {
+  display: inline-block;
+}
+.header .header-nav ul li a {
+  margin: 20px;
+  padding: 10px;
+  color: #000000;
+  background: #ecf6e9;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: all 0.1s;
+}
+.header .header-nav ul li a:hover {
+  background: #3a9f35;
+  color: #ecf6e9;
+}
+
+.banner {
+  display: flex;
+}
+.banner img {
+  width: 50%;
+}
+
+.container {
+  width: 100%;
+  margin: 20px auto;
+}
+
+.flex {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 10px;
+  text-align: center;
+  gap: 50px;
+  margin-bottom: 20px;
+}
+
+.bottom-ver-mais {
+  text-decoration: none;
+  background: #ecf6e9;
+  color: #000000;
+  padding: 10px;
+  border-radius: 5px;
+}
+.bottom-ver-mais:hover {
+  background: #3a9f35;
+  color: #ecf6e9;
+}
+
+p {
+  margin: 15px;
+  line-height: 30px;
+}
+
+.main-footer {
+  width: 100%;
+  background: linear-gradient(to top, #144115, rgba(0, 0, 0, 0));
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+.main-footer p {
+  margin: 0;
+  opacity: 0.5;
+}
+
+/* Controla a estrutura que envolve as rações no Vermais.php */
+.racao-card {
+  width: 300px; /* Define uma largura fixa menor para o card da ração */
+  margin: 20px;
+  display: inline-block; /* Alinha um card ao lado do outro */
+  vertical-align: top;
+  text-align: center;
+  /* Altera diretamente o tamanho das imagens das rações */
+}
+.racao-card img {
+  width: 100%; /* Força a imagem a respeitar os 300px do card pai */
+  height: 250px; /* Define uma altura fixa para todas ficarem iguais */
+  -o-object-fit: contain;
+     object-fit: contain; /* Garante que a foto da ração não fique cortada nem amassada */
+}
+.racao-card {
+  /* Ajusta o tamanho dos textos abaixo da ração */
+}
+.racao-card h3 {
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+header.header-estoque {
+  width: 100%;
+  background: linear-gradient(to right, #2b6140, #418c5d);
+  padding: 15px 0;
+  margin-top: 0 !important;
+  margin-bottom: 30px;
+}
+header.header-estoque .header-nav {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: flex-end; /* Mude para flex-start se preferir o botão na esquerda */
+}
+header.header-estoque ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+header.header-estoque a {
+  color: #ffffff !important;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+header.header-estoque a:hover {
+  text-decoration: underline;
+}/*# sourceMappingURL=style.css.map */
